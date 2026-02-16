@@ -1,2 +1,2 @@
-# Gollub-group.GitHub.io
+# gollubgroup.GitHub.io
 Personal Professional Website
